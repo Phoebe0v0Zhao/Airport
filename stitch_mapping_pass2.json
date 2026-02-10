@@ -1,0 +1,131 @@
+{
+  "input_jsonl": "E:\\Airport\\truck_speed_brake_stitched.jsonl",
+  "stitch_params": {
+    "STITCH_MAX_GAP_FRAMES": 720,
+    "STITCH_VELOCITY_POINTS": 4,
+    "STITCH_MAX_DIST_RATIO": 1,
+    "STITCH_MAX_DIST_PX_MIN": 120.0,
+    "STITCH_MAX_SIZE_RATIO": 2.2
+  },
+  "temp_to_track_id": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "6": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "15": 3,
+    "16": 3,
+    "18": 3,
+    "23": 3,
+    "27": 3,
+    "4": 4,
+    "5": 5,
+    "10": 5,
+    "17": 5,
+    "19": 5,
+    "20": 5,
+    "24": 5,
+    "7": 6,
+    "9": 6,
+    "8": 7,
+    "11": 8,
+    "21": 9,
+    "22": 9,
+    "25": 9,
+    "26": 9
+  },
+  "chosen_edges": [
+    {
+      "end_temp_id": 23,
+      "start_temp_id": 27,
+      "score": 0.08163310639160835
+    },
+    {
+      "end_temp_id": 18,
+      "start_temp_id": 23,
+      "score": 0.24897551621727088
+    },
+    {
+      "end_temp_id": 25,
+      "start_temp_id": 26,
+      "score": 1.6266181610848043
+    },
+    {
+      "end_temp_id": 13,
+      "start_temp_id": 14,
+      "score": 1.7118100640029903
+    },
+    {
+      "end_temp_id": 12,
+      "start_temp_id": 13,
+      "score": 1.877756108823856
+    },
+    {
+      "end_temp_id": 16,
+      "start_temp_id": 18,
+      "score": 4.009613398364669
+    },
+    {
+      "end_temp_id": 21,
+      "start_temp_id": 22,
+      "score": 8.025926369027985
+    },
+    {
+      "end_temp_id": 14,
+      "start_temp_id": 15,
+      "score": 9.149732328234574
+    },
+    {
+      "end_temp_id": 15,
+      "start_temp_id": 16,
+      "score": 9.35714285714289
+    },
+    {
+      "end_temp_id": 10,
+      "start_temp_id": 17,
+      "score": 18.116895801202833
+    },
+    {
+      "end_temp_id": 17,
+      "start_temp_id": 19,
+      "score": 18.4164947365284
+    },
+    {
+      "end_temp_id": 20,
+      "start_temp_id": 24,
+      "score": 20.50944230558585
+    },
+    {
+      "end_temp_id": 5,
+      "start_temp_id": 10,
+      "score": 23.548778344077707
+    },
+    {
+      "end_temp_id": 7,
+      "start_temp_id": 9,
+      "score": 28.807859578005825
+    },
+    {
+      "end_temp_id": 22,
+      "start_temp_id": 25,
+      "score": 34.63461667556276
+    },
+    {
+      "end_temp_id": 19,
+      "start_temp_id": 20,
+      "score": 36.40263118539852
+    },
+    {
+      "end_temp_id": 3,
+      "start_temp_id": 6,
+      "score": 85.94040995978771
+    },
+    {
+      "end_temp_id": 6,
+      "start_temp_id": 12,
+      "score": 88.85305318028713
+    }
+  ]
+}
